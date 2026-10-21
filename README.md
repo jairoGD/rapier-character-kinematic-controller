@@ -41,10 +41,6 @@ This implementation focuses on real-world behavior:
 
 ---
 
-## Usage
-
-This is a **working reference implementation**, not just theory.
-
 ### Basic integration
 
 1. Plug the controller into your update loop
